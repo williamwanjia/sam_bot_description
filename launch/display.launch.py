@@ -12,7 +12,7 @@ def generate_launch_description():
         "sam_bot_description"
     )
     default_model_path = os.path.join(
-        pkg_share, "src", "description", "sam_bot_description.urdf"
+        pkg_share, "src", "description", "sam_bot_description.sdf"
     )
     default_rviz_config_path = os.path.join(pkg_share, "rviz", "config.rviz")
 
